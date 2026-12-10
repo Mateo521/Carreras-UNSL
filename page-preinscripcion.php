@@ -10,17 +10,12 @@ get_header();
 
 
 
-
-<!-- HERO -->
 <section class="bg-[#0b1f4a] px-6 relative overflow-hidden">
     <img src="/static/inscripciones.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-20" />
     <div class="absolute inset-0 bg-gradient-to-r from-[#0b1f4a] via-[#0b1f4acc] to-[#0b1f4a55]"></div>
 
     <div class="relative max-w-7xl mx-auto py-20 lg:py-28">
-        <!--p class="text-[#88CAFC] text-md font-bold  uppercase mb-4 flex items-center gap-3"> 
-        
-            Ingreso 2027
-        </p-->
+
         <h1 class=" text-white text-4xl lg:text-5xl font-bold leading-tight mb-4"> <!-- font-['Libre_Baskerville',serif] -->
             Preinscripción
             <em class="text-[#88CAFC] not-italic">Online</em>
@@ -29,7 +24,7 @@ get_header();
             Comenzá tu camino en la UNSL. Completá tu preinscripción antes de la inscripción presencial.
         </p>
 
-        <!-- Steps strip -->
+
         <div class="flex flex-wrap gap-4 mt-10">
             <div class="flex items-center gap-3 bg-[#ffffff0d] border border-[#ffffff12] rounded px-4 py-3">
                 <span
@@ -61,7 +56,6 @@ get_header();
 </section>
 
 
-<!-- BREADCRUMB -->
 <div class="bg-white border-b border-[#D8DEE5]">
     <div class="max-w-7xl mx-auto px-6 py-3 flex items-center gap-2 text-md text-[#1a1a2e55]">
         <a href="/" class="hover:text-[#0b1f4a] transition-colors">Inicio</a>
@@ -72,27 +66,17 @@ get_header();
     </div>
 </div>
 
-<!-- MAIN CONTENT -->
 <div class="max-w-7xl mx-auto px-6 py-12">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
 
-        <!-- ─── INGRESO POR PRIMERA VEZ ─── -->
         <div class="flex flex-col gap-6">
             <div class="bg-white rounded border border-[#D8DEE5] overflow-hidden">
 
-                <!-- Header -->
+
                 <div class="bg-[#0b1f4a] px-7 py-6 relative overflow-hidden">
-                    <!--div class="absolute -top-6 -right-6 w-24 h-24 rounded-full bg-[#88CAFC] opacity-10 pointer-events-none">
-                    </div-->
+
                     <div class="flex items-start gap-4 relative">
-                        <!--div
-                            class="w-11 h-11 rounded bg-[#88CAFC18] border border-[#88CAFC30] flex items-center justify-center shrink-0 mt-0.5">
-                            <svg class="w-5 h-5 text-[#88CAFC]" fill="none" stroke="currentColor" stroke-width="2"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M18 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0ZM3 19.235v-.11a6.375 6.375 0 0 1 12.75 0v.109A12.318 12.318 0 0 1 9.374 21c-2.331 0-4.512-.645-6.374-1.766Z" />
-                            </svg>
-                        </div-->
+
                         <div>
                             <p class="text-[#24a1ff] text-base font-black uppercase  mb-1">Primera vez en la UNSL <!-- tracking-[0.2em] -->
                             </p>
@@ -240,7 +224,7 @@ get_header();
                             <div class="flex-1 min-w-0">
                                 <p class="text-[#1a1a2e] text-sm font-semibold leading-snug group-hover:text-[#0b1f4a]">
                                     Facultad de Ciencias de la Salud</p>
-                                <p class="text-[#10101F] text-[10px]">FCS · San Luis · Villa Mercedes</p>
+                                <p class="text-[#10101F] text-[10px]">FCS · San Luis</p>
                             </div>
                             <svg class="w-4 h-4 text-[#1a1a2e22] group-hover:text-[#88CAFC] shrink-0 transition-colors" fill="none"
                                 stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -296,21 +280,15 @@ get_header();
             </div>
         </div>
 
-        <!-- ─── COLUMNA DERECHA ─── -->
+
         <div class="flex flex-col gap-6">
 
 
             <div class="bg-white rounded border border-[#D8DEE5] overflow-hidden">
                 <div class="bg-[#0b1f4a] px-7 py-6 relative overflow-hidden">
-                    <!--div class="absolute -top-6 -right-6 w-24 h-24 rounded-full bg-white opacity-10 pointer-events-none"></div-->
+
                     <div class="flex items-start gap-4 relative">
-                        <!--div
-                            class="w-11 h-11 rounded bg-[#ffffff15] border border-[#ffffff20] flex items-center justify-center shrink-0 mt-0.5">
-                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
-                            </svg>
-                        </div-->
+
                         <div>
                             <p class="text-white text-base font-black uppercase  mb-1">Ya tengo usuario UNSL</p>
                             <h2 class=" text-white text-xl font-bold leading-tight">Ya soy alumno de la UNSL</h2> <!-- font-['Libre_Baskerville',serif] -->
@@ -326,38 +304,33 @@ get_header();
                     </p>
 
                     <a href="http://g3.unsl.edu.ar/g3/" target="_blank"
-                        class="group flex items-center gap-3 w-full p-4 rounded border-2 border-[#0b1f4a] hover:bg-[#0b1f4a] transition-all duration-200">
-                        <!--div
-                            class="w-10 h-10 rounded-lg bg-[#ecfdf5] group-hover:bg-[#ffffff15] flex items-center justify-center shrink-0 transition-colors">
-                            <svg class="w-5 h-5 text-[#1a6b52] group-hover:text-white transition-colors" fill="none"
-                                stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0H3" />
-                            </svg>
-                        </div-->
+                        class="group flex items-center gap-3 w-full p-4 rounded border-2 border-[#0b1f4a] mb-3 hover:bg-[#0b1f4a] transition-all duration-200">
+
                         <div class="flex-1">
                             <p class="text-[#0b1f4a] group-hover:text-white font-bold text-sm transition-colors">Acceder a SIU Guaraní
                             </p>
                             <p class="text-[#0b1f4a88] group-hover:text-[#ffffff77] text-md transition-colors">g3.unsl.edu.ar/g3</p>
                         </div>
-                        <!--svg class="w-4 h-4 text-[#1a6b52] group-hover:text-white shrink-0 transition-colors" fill="none"
-                            stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                        </svg-->
+
+                    </a>
+
+                    <a href="https://autogestion-posgrado.unsl.edu.ar/g3w/" target="_blank"
+                        class="group flex items-center gap-3 w-full p-4 rounded border-2 border-[#0b1f4a] hover:bg-[#0b1f4a] transition-all duration-200">
+
+                        <div class="flex-1">
+                            <p class="text-[#0b1f4a] group-hover:text-white font-bold text-sm transition-colors">Acceder a SIU Guaraní para Posgrado
+                            </p>
+                            <p class="text-[#0b1f4a88] group-hover:text-[#ffffff77] text-md transition-colors">autogestion-posgrado.unsl.edu.ar/g3w/</p>
+                        </div>
+
                     </a>
                 </div>
             </div>
 
-            <!-- INSCRIPCION PRESENCIAL -->
+
             <div class="bg-white rounded border border-[#D8DEE5] overflow-hidden">
                 <div class="border-b border-[#DADBED] px-7 py-5 flex items-center gap-3">
-                    <!--div class="w-8 h-8 rounded-lg bg-[#fff7ed] flex items-center justify-center shrink-0">
-                        <svg class="w-4 h-4 text-[#92400e]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" />
-                        </svg>
-                    </div-->
+
                     <h2 class=" text-[#0b1f4a] font-bold text-lg">Inscripción presencial</h2> <!-- font-['Libre_Baskerville',serif] -->
                 </div>
                 <div class="px-7 py-6">
@@ -367,7 +340,7 @@ get_header();
                         Facultades dispongan.
                     </p>
 
-                    <!-- Steps -->
+
                     <div class="flex flex-col gap-3">
                         <div class="flex items-center gap-3 p-4 rounded bg-[#EEF1F5]">
                             <span
@@ -390,15 +363,9 @@ get_header();
                 </div>
             </div>
 
-            <!-- DOCUMENTACION -->
             <div class="bg-white rounded border border-[#D8DEE5] overflow-hidden">
                 <div class="border-b border-[#DADBED] px-7 py-5 flex items-center gap-3">
-                    <!--div class="w-8 h-8 rounded-lg bg-[#eff6ff] flex items-center justify-center shrink-0">
-                        <svg class="w-4 h-4 text-[#1e40af]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
-                        </svg>
-                    </div-->
+
                     <h2 class=" text-[#0b1f4a] font-bold text-lg">Documentación requerida</h2> <!-- font-['Libre_Baskerville',serif] -->
                 </div>
                 <div class="px-7 py-6 flex flex-col gap-3">
@@ -438,7 +405,7 @@ get_header();
                         </p>
                     </div>
 
-                
+
                     <div class="mt-2 rounded border border-[#88CAFC44] bg-[#EFF7FF] p-4">
                         <p class="text-[#0b1f4a] text-md font-bold uppercase tracking-widest mb-3 flex items-center gap-2">
                             <svg class="w-4 h-4 text-[#88CAFC]" fill="none" stroke="currentColor" stroke-width="2"

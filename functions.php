@@ -92,7 +92,7 @@ function unsl_registrar_cpt_taxonomias()
         'labels'            => $labels_facultad,
         'show_ui'           => true,
         'show_admin_column' => true,
-        'rewrite'           => array('slug' => 'unidad-academica'),  
+        'rewrite'           => array('slug' => 'unidad-academica'),
         'show_in_rest'      => true
     ));
 
@@ -135,21 +135,26 @@ add_action('init', 'unsl_registrar_cpt_taxonomias', 0);
 
 
 
+add_action('template_redirect', 'unsl_legacy_url_redirects');
 
-add_action( 'template_redirect', 'unsl_legacy_url_redirects' );
-
-function unsl_legacy_url_redirects() {
+function unsl_legacy_url_redirects()
+{
     $request_uri = $_SERVER['REQUEST_URI'];
-    $path = parse_url( $request_uri, PHP_URL_PATH );
-    $path = rtrim( $path, '/' );
+    $path = parse_url($request_uri, PHP_URL_PATH);
+    $path = rtrim($path, '/');
+
+    if (preg_match('#(?:^|/)preinscripcion-online$#i', $path)) {
+        wp_safe_redirect(home_url('/preinscripcion/'), 301);
+        exit;
+    }
 
     $path = preg_replace('#(/page)?/\d+$#i', '', $path);
 
-   
     $redirects = [
+    
         '/facultades'                 => '/unidades-academicas/',
-        
-        // Facultades 
+
+    
         '/facultades/fqbyf'           => '/unidad-academica/fqbyf/',
         '/facultades/fcfmyn'          => '/unidad-academica/fcfmyn/',
         '/facultades/fica'            => '/unidad-academica/fica/',
@@ -160,31 +165,69 @@ function unsl_legacy_url_redirects() {
         '/facultades/ftu'             => '/unidad-academica/ftu/',
         '/facultades/ipau'            => '/unidad-academica/ipau/',
 
-        // Sedes
+    
         '/sedes/san-luis'             => '/carreras/?sede=san-luis',
         '/sedes/merlo'                => '/carreras/?sede=merlo',
         '/sedes/villa-mercedes'       => '/carreras/?sede=villa-mercedes',
 
-        // Tipos de carrera
+        
         '/tipo-carrera'               => '/carreras/',
         '/tipo-carrera/licenciaturas' => '/carreras/?tipo-de-profesion=licenciatura',
         '/tipo-carrera/ingenierias'   => '/carreras/?tipo-de-profesion=ingenieria',
         '/tipo-carrera/profesorados'  => '/carreras/?tipo-de-profesion=profesorado',
         '/tipo-carrera/tecnicaturas'  => '/carreras/?tipo-de-profesion=tecnicatura',
 
-        // Páginas sueltas
+    
         '/pages/preinscripcion'       => '/preinscripcion/',
-        '/preinscripcion-online'      => '/preinscripcion/'  
+        '/preinscripcion-online'      => '/preinscripcion/',
+
+        
+        '/carreras/prof-mat'          => '/carreras/profesorado-en-matematica/',
+        '/carreras/lic-bioquimica'    => '/carreras/licenciatura-en-bioquimica/',
+        '/carreras/tec-min'           => '/carreras/tecnicatura-universitaria-en-mineria/',
+        '/carreras/prof-quim'         => '/carreras/profesorado-universitario-en-quimica/',
+        '/carreras/lic-fisica'        => '/carreras/licenciatura-en-fisica/',
+        '/carreras/lic-enferm'        => '/carreras/licenciatura-en-enfermeria/',
+        '/carreras/lic-kine'          => '/carreras/licenciatura-en-kinesiologia-y-fisiatria/',
+        '/carreras/ing-quimica'       => '/carreras/ingenieria-quimica/',
+        '/carreras/lic-quim'          => '/carreras/licenciatura-en-quimica/',
+        '/carreras/tec-telecom'       => '/carreras/tecnicatura-universitaria-en-telecomunicaciones/',
+        '/carreras/prof-letras'       => '/carreras/profesorado-universitario-en-letras/',
+        '/carreras/tec-web'           => '/carreras/tecnicatura-universitaria-en-web/',
+        '/carreras/lic-psico'         => '/carreras/licenciatura-en-psicologia/',
+        '/carreras/tec-foto/'         => '/carreras/tecnicatura-universitaria-en-fotografia',
+        '/carreras/lic-periodismo'    => '/carreras/licenciatura-en-periodismo/',
+        '/carreras/guia-turismo'      => '/carreras/guia-universitario-de-turismo/',
+        '/carreras/tec-parques'       => '/carreras/tecnicatura-universitaria-en-parques-jardines-y-floricultura/',
+        '/carreras/tec-redes-comp'    => '/carreras/tecnicatura-universitaria-en-redes-de-computadoras/',
+        '/carreras/tec-ob-via'        => '/carreras/tecnicatura-universitaria-en-obras-viales/',
+        '/carreras/lic-trab-social'   => '/carreras/licenciatura-en-trabajo-social/',
+        '/carreras/tec-gest-hotelera' => '/carreras/tecnicatura-universitaria-en-gestion-hotelera/',
+        '/carreras/prof-univ-teatro'  => '/carreras/profesorado-universitario-en-teatro/',
+        '/carreras/lic-cs-mat'        => '/carreras/licenciatura-en-ciencias-matematicas/',
+        '/carreras/tec-mantenim-ind'  => '/carreras/tecnicatura-universitaria-en-mantenimiento-industrial/',
+        '/carreras/lic-cs-geo'        => '/carreras/licenciatura-en-ciencias-geologicas/',
+        '/carreras/tec-acom-terap'    => '/carreras/tecnicatura-universitaria-en-acompanamiento-terapeutico/',
+        '/carreras/ing-electronica-osd' => '/carreras/ingenieria-electronica-con-orientacion-en-sistemas-digitales/',
+        '/carreras/lic-cs-comp'       => '/carreras/licenciatura-en-ciencias-de-la-computacion/',
+        '/carreras/lic-hig-seg'       => '/carreras/licenciatura-en-higiene-y-seguridad-ciclo-de-complementacion-curricular/',
+        '/carreras/lic-en-bromatologia' => '/carreras/licenciatura-en-bromatologia/',
+        '/carreras/tec-prod-plantas'  => '/carreras/tecnicatura-universitaria-en-produccion-de-plantas-aromaticas/',
+        '/carreras/tec-prod-musical'  => '/carreras/tecnicatura-universitaria-en-produccion-musical/',
+        '/carreras/prof-edu-primaria' => '/carreras/profesorado-universitario-en-educacion-primaria/',
+        '/carreras/lic-cs-tec-alim'   => '/carreras/licenciatura-en-ciencia-y-tecnologia-de-los-alimentos/',
+        '/carreras/lic-prod-radio-tv' => '/carreras/licenciatura-en-produccion-de-radio-y-television/',
+        '/carreras/tec-adm-gest-univ' => '/carreras/tecnicatura-universitaria-en-gestion-turistica/',
+        '/carreras/tec-gest-org-depor' => '/carreras/tecnicatura-universitaria-en-gestion-de-organizaciones-deportivas/',
+        '/carreras/tec-univ-t-sig'     => '/carreras/tecnicatura-universitaria-en-teledeteccion-y-sistemas-de-informacion-geografica-t-sig/',
+        '/carreras/prof-musica-pop'   => '/carreras/profesorado-universitario-en-musica-popular-latinoamericana/'
     ];
 
-    if ( array_key_exists( $path, $redirects ) ) {
-        wp_redirect( home_url( $redirects[ $path ] ), 301 );
+    if (array_key_exists($path, $redirects)) {
+        wp_redirect(home_url($redirects[$path]), 301);
         exit;
     }
 }
-
-
-
 
 
 
@@ -207,23 +250,20 @@ add_action('rest_api_init', function () {
     ));
 });
 
-add_filter( 'wpseo_metadesc', 'dinamizar_meta_desc_carreras' );
+add_filter('wpseo_metadesc', 'dinamizar_meta_desc_carreras');
 
-function dinamizar_meta_desc_carreras( $desc ) {
+function dinamizar_meta_desc_carreras($desc)
+{
 
-    if ( is_singular( 'carrera' ) ) { 
+    if (is_singular('carrera')) {
         $titulo_otorgado = get_field('titulo_otorgado') ?: get_the_title(); //
-        $duracion = get_field('duracion_carrera') ?: 'duración no especificada'; 
-        
+        $duracion = get_field('duracion_carrera') ?: 'duración no especificada';
+
 
         $nueva_desc = "Estudiá para ser " . esc_attr($titulo_otorgado) . " en la UNSL. Formación de " . esc_attr($duracion) . ". Conocé los alcances del título, modalidad y el plan de estudios completo.";
-        
 
-        return wp_trim_words( $nueva_desc, 25, '...' );
+
+        return wp_trim_words($nueva_desc, 25, '...');
     }
     return $desc;
 }
-
-
-
-

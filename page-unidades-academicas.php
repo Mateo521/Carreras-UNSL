@@ -45,7 +45,7 @@ get_header();
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <?php
             $facultades = [
-                ['sigla' => 'FCS', 'nombre' => 'Facultad de Ciencias de la Salud', 'sede' => 'San Luis · Villa Mercedes', 'color_bg' => 'bg-[#f0ffca]', 'color_txt' => 'text-[#88ae2a]', 'img' => 'fcs.png'],
+                ['sigla' => 'FCS', 'nombre' => 'Facultad de Ciencias de la Salud', 'sede' => 'San Luis', 'color_bg' => 'bg-[#f0ffca]', 'color_txt' => 'text-[#88ae2a]', 'img' => 'fcs.png'],
                 ['sigla' => 'FCEJS', 'nombre' => 'Facultad de Ciencias Económicas, Jurídicas y Sociales', 'sede' => 'Villa Mercedes', 'color_bg' => 'bg-[#f4e7ff]', 'color_txt' => 'text-[#4b256b]', 'img' => 'fcejs.png'],
                 ['sigla' => 'FCFMYN', 'nombre' => 'Facultad de Ciencias Físico Matemáticas y Naturales', 'sede' => 'San Luis', 'color_bg' => 'bg-[#fff1f0]', 'color_txt' => 'text-[#d2231f]', 'img' => 'fcfmyn.png'],
                 ['sigla' => 'FCH', 'nombre' => 'Facultad de Ciencias Humanas', 'sede' => 'San Luis', 'color_bg' => 'bg-[#fbdac7]', 'color_txt' => 'text-[#e5641c]', 'img' => 'fch.png'],

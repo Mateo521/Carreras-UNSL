@@ -157,7 +157,7 @@ while (have_posts()) : the_post();
                         <div class="border-b border-[#DADBED] px-7 py-5 flex items-center gap-3">
                             <h2 class=" text-[#0b1f4a] font-bold text-lg">Objetivos de la carrera</h2> 
                         </div>
-                        <div class="px-7 py-6 text-black text-sm leading-relaxed wp-content-format">
+                        <div class="px-7 py-6 text-black text-base leading-relaxed wp-content-format">
                             <?php echo get_field('objetivos_carrera'); ?>
                         </div>
                     </section>
@@ -168,7 +168,7 @@ while (have_posts()) : the_post();
                         <div class="border-b border-[#DADBED] px-7 py-5 flex items-center gap-3">
                             <h2 class=" text-[#0b1f4a] font-bold text-lg">Alcances e incumbencias del título</h2> 
                         </div>
-                        <div class="px-7 py-6 text-black text-sm leading-relaxed wp-content-format">
+                        <div class="px-7 py-6 text-black text-base leading-relaxed wp-content-format">
                             <?php echo get_field('alcances_titulo'); ?>
                         </div>
                     </section>
